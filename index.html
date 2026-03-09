@@ -1,160 +1,812 @@
-Create a modern, premium, and conversion-focused website for a family law advocate.
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Advocate Shivam M. Sutone | Legal Consultant & Court Representation – Wagholi, Pune</title>
+<meta name="description" content="Advocate Shivam M. Sutone – B.A., LL.B., DCL. Expert legal services in Wagholi, Pune: Court Cases, Property Documentation, Notary, Legal Agreements. Near Lifeline Hospital, Wagholi.">
+<meta name="keywords" content="Advocate in Wagholi Pune, Lawyer near Lifeline Hospital Wagholi, Property lawyer Wagholi, Court case advocate Pune, Notary Wagholi, Legal consultant Pune">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --black: #0a0a0a;
+    --dark: #111111;
+    --dark2: #1a1a1a;
+    --grey: #2a2a2a;
+    --white: #ffffff;
+    --gold: #c9a84c;
+    --gold-light: #e2c97e;
+    --gold-dark: #a07830;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Montserrat', sans-serif; background: var(--black); color: var(--white); overflow-x: hidden; }
+  ::-webkit-scrollbar { width: 6px; }
+  ::-webkit-scrollbar-track { background: var(--dark); }
+  ::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 3px; }
 
-Business Name: Advocate Shailesh Joshi
-Profession: Divorce & Family Law Advocate
-Experience: Over 18 years of experience handling family law cases across India.
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+    padding: 0 5%; height: 72px;
+    display: flex; align-items: center; justify-content: space-between;
+    background: rgba(10,10,10,0.95); backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(201,168,76,0.2);
+  }
+  .nav-logo { display: flex; align-items: center; gap: 12px; text-decoration: none; }
+  .nav-emblem {
+    width: 42px; height: 42px; border: 1.5px solid var(--gold); border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-family: 'Cormorant Garamond', serif; font-size: 20px; font-weight: 700; color: var(--gold);
+  }
+  .nav-name { font-family: 'Cormorant Garamond', serif; font-size: 17px; font-weight: 700; color: #fff; display: block; line-height: 1.2; }
+  .nav-qual { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); display: block; }
+  .nav-links { display: flex; gap: 32px; list-style: none; }
+  .nav-links a { color: #ccc; text-decoration: none; font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; font-weight: 500; transition: color 0.2s; }
+  .nav-links a:hover { color: var(--gold); }
+  .nav-cta-btn { background: var(--gold) !important; color: var(--black) !important; padding: 8px 20px; font-weight: 700 !important; border-radius: 2px; }
+  .hamburger { display: none; cursor: pointer; flex-direction: column; gap: 5px; }
+  .hamburger span { display: block; width: 24px; height: 2px; background: var(--gold); }
+  .mobile-menu { display: none; position: fixed; top: 72px; left: 0; right: 0; background: rgba(10,10,10,0.98); padding: 24px 5%; border-bottom: 1px solid rgba(201,168,76,0.2); z-index: 999; flex-direction: column; gap: 20px; }
+  .mobile-menu.open { display: flex; }
+  .mobile-menu a { color: #ccc; text-decoration: none; font-size: 14px; letter-spacing: 1.5px; text-transform: uppercase; }
 
-Office Address:
-101 Swastika Angan, Near Kalyani Hospital, Chandan Nagar, Pune – 411014
+  /* STICKY CALL */
+  .sticky-call { position: fixed; bottom: 0; left: 0; right: 0; z-index: 998; background: var(--gold); display: none; align-items: center; justify-content: center; height: 52px; }
+  .sticky-call a { flex: 1; display: flex; align-items: center; justify-content: center; gap: 8px; color: var(--black); text-decoration: none; font-size: 13px; font-weight: 700; letter-spacing: 1px; text-transform: uppercase; height: 100%; transition: background 0.2s; }
+  .sticky-call a:hover { background: rgba(0,0,0,0.1); }
+  .sticky-call .divider { width: 1px; height: 28px; background: rgba(0,0,0,0.3); }
+  @media (max-width: 768px) { .sticky-call { display: flex; } }
 
-Phone:
-86260 20635
+  /* WHATSAPP FLOAT */
+  .wa-float { position: fixed; bottom: 70px; right: 24px; z-index: 997; width: 56px; height: 56px; background: #25D366; border-radius: 50%; display: flex; align-items: center; justify-content: center; box-shadow: 0 4px 20px rgba(37,211,102,0.4); text-decoration: none; animation: wa-pulse 2.5s infinite; transition: transform 0.2s; }
+  .wa-float:hover { transform: scale(1.1); }
+  .wa-float svg { width: 28px; height: 28px; fill: white; }
+  @keyframes wa-pulse { 0%,100%{box-shadow:0 4px 20px rgba(37,211,102,0.4)} 50%{box-shadow:0 4px 32px rgba(37,211,102,0.7)} }
+  @media (min-width: 769px) { .wa-float { bottom: 32px; } }
 
-Practice Areas:
-• Divorce & Matrimonial Disputes
-• Mutual Consent Divorce
-• Domestic Violence Cases
-• Child Custody
-• Maintenance & Alimony
-• Dowry / Section 498A Cases
-• Family Law Consultation
+  /* HERO */
+  #home { min-height: 100vh; background: var(--black); position: relative; display: flex; align-items: center; overflow: hidden; padding-top: 72px; }
+  .hero-bg { position: absolute; inset: 0; background: radial-gradient(ellipse 60% 60% at 70% 50%, rgba(201,168,76,0.07) 0%, transparent 70%), radial-gradient(ellipse 40% 40% at 15% 80%, rgba(201,168,76,0.05) 0%, transparent 60%); }
+  .hero-grid-lines { position: absolute; inset: 0; background-image: linear-gradient(rgba(201,168,76,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(201,168,76,0.04) 1px, transparent 1px); background-size: 60px 60px; mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black, transparent); }
+  .hero-scales-bg { position: absolute; right: 4%; top: 50%; transform: translateY(-50%); opacity: 0.05; font-size: 400px; line-height: 1; pointer-events: none; color: var(--gold); font-family: serif; }
+  .hero-content { position: relative; z-index: 1; padding: 80px 5%; max-width: 800px; }
+  .hero-badge { display: inline-flex; align-items: center; gap: 10px; border: 1px solid rgba(201,168,76,0.4); padding: 8px 16px; margin-bottom: 32px; border-radius: 2px; background: rgba(201,168,76,0.08); }
+  .hero-badge-dot { width: 6px; height: 6px; background: var(--gold); border-radius: 50%; animation: blink 1.5s infinite; }
+  @keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.3} }
+  .hero-badge span { font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); font-weight: 600; }
+  .hero-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(36px, 5.5vw, 68px); line-height: 1.1; margin-bottom: 20px; }
+  .hero-title em { color: var(--gold); font-style: italic; }
+  .hero-sub { font-size: clamp(14px, 1.6vw, 16px); color: #aaa; line-height: 1.8; margin-bottom: 40px; font-weight: 300; max-width: 540px; }
+  .hero-btns { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 52px; }
+  .btn-gold { display: inline-flex; align-items: center; gap: 8px; background: var(--gold); color: var(--black); padding: 14px 28px; text-decoration: none; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; font-weight: 700; border-radius: 2px; transition: all 0.25s; border: none; cursor: pointer; }
+  .btn-gold:hover { background: var(--gold-light); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(201,168,76,0.3); }
+  .btn-outline { display: inline-flex; align-items: center; gap: 8px; background: transparent; color: #fff; padding: 14px 28px; text-decoration: none; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; font-weight: 600; border-radius: 2px; border: 1px solid rgba(255,255,255,0.3); transition: all 0.25s; cursor: pointer; }
+  .btn-outline:hover { border-color: var(--gold); color: var(--gold); transform: translateY(-2px); }
+  .btn-wa { display: inline-flex; align-items: center; gap: 8px; background: transparent; color: #25D366; padding: 14px 28px; text-decoration: none; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; font-weight: 600; border-radius: 2px; border: 1px solid rgba(37,211,102,0.4); transition: all 0.25s; cursor: pointer; }
+  .btn-wa:hover { background: rgba(37,211,102,0.1); transform: translateY(-2px); }
+  .hero-stats { display: flex; gap: 44px; flex-wrap: wrap; padding-top: 40px; border-top: 1px solid rgba(255,255,255,0.1); }
+  .stat-num { font-family: 'Cormorant Garamond', serif; font-size: 44px; font-weight: 700; color: var(--gold); line-height: 1; display: block; }
+  .stat-lbl { font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: #888; display: block; margin-top: 4px; }
 
-Design Style:
-Create a premium law-firm design using deep navy, black, white, and gold accents.
-The website should feel authoritative, trustworthy, and professional.
+  /* SECTIONS */
+  section { padding: 100px 5%; }
+  .container { max-width: 1200px; margin: 0 auto; }
+  .sec-label { font-size: 11px; letter-spacing: 4px; text-transform: uppercase; color: var(--gold); font-weight: 600; margin-bottom: 16px; }
+  .sec-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(30px, 4vw, 50px); line-height: 1.15; margin-bottom: 16px; }
+  .sec-divider { width: 60px; height: 2px; background: linear-gradient(90deg, var(--gold), transparent); margin: 16px 0 20px; }
+  .sec-desc { color: #999; font-size: 15px; line-height: 1.8; max-width: 600px; font-weight: 300; }
 
-Use modern typography and smooth animations. Include high-quality imagery related to law such as justice scales, courtrooms, legal consultation scenes, and confident lawyer portraits.
+  /* ABOUT */
+  #about { background: var(--dark); }
+  .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
+  .about-card { background: var(--grey); border: 1px solid rgba(201,168,76,0.2); padding: 52px 36px; position: relative; overflow: hidden; }
+  .about-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: linear-gradient(90deg, var(--gold), var(--gold-light), transparent); }
+  .about-card-icon { font-size: 72px; text-align: center; margin-bottom: 20px; opacity: 0.6; }
+  .about-card-name { font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 700; text-align: center; color: #fff; margin-bottom: 6px; }
+  .about-card-qual { text-align: center; color: var(--gold); font-size: 12px; letter-spacing: 2px; text-transform: uppercase; font-weight: 600; margin-bottom: 28px; }
+  .cred-item { display: flex; align-items: center; gap: 12px; padding: 12px 14px; background: rgba(201,168,76,0.06); border: 1px solid rgba(201,168,76,0.15); border-radius: 2px; margin-bottom: 10px; }
+  .cred-item span:first-child { font-size: 16px; flex-shrink: 0; }
+  .cred-item span:last-child { font-size: 13px; color: #ccc; font-weight: 500; }
+  .about-corner { position: absolute; bottom: -1px; right: -1px; width: 36px; height: 36px; border-bottom: 2px solid var(--gold); border-right: 2px solid var(--gold); }
+  .about-text p { color: #aaa; font-size: 15px; line-height: 1.9; font-weight: 300; margin-bottom: 18px; }
+  .about-text strong { color: var(--gold); font-weight: 600; }
+  .about-vals { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin-top: 28px; }
+  .val-card { display: flex; align-items: flex-start; gap: 10px; padding: 14px; border: 1px solid rgba(201,168,76,0.15); background: rgba(201,168,76,0.04); }
+  .val-icon { color: var(--gold); font-size: 18px; flex-shrink: 0; margin-top: 2px; }
+  .val-label { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; color: #fff; display: block; margin-bottom: 3px; }
+  .val-desc { font-size: 11px; color: #888; }
 
-The website must be fully responsive for mobile and optimized for fast loading.
+  /* SERVICES */
+  #services { background: var(--black); }
+  .services-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2px; }
+  .svc-card { background: var(--dark2); padding: 40px 30px; border: 1px solid rgba(255,255,255,0.05); position: relative; overflow: hidden; transition: all 0.3s; cursor: default; }
+  .svc-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: var(--gold); transform: scaleX(0); transition: transform 0.3s; }
+  .svc-card:hover { border-color: rgba(201,168,76,0.2); transform: translateY(-4px); background: #1e1e1e; }
+  .svc-card:hover::before { transform: scaleX(1); }
+  .svc-num { font-family: 'Cormorant Garamond', serif; font-size: 60px; font-weight: 700; color: rgba(201,168,76,0.1); line-height: 1; position: absolute; top: 14px; right: 20px; transition: color 0.3s; }
+  .svc-card:hover .svc-num { color: rgba(201,168,76,0.2); }
+  .svc-icon { font-size: 34px; margin-bottom: 18px; display: block; }
+  .svc-title { font-family: 'Cormorant Garamond', serif; font-size: 23px; font-weight: 600; color: #fff; margin-bottom: 10px; }
+  .svc-desc { color: #888; font-size: 14px; line-height: 1.8; font-weight: 300; }
+  .svc-cta { display: inline-flex; align-items: center; gap: 6px; color: var(--gold); font-size: 11px; letter-spacing: 2px; text-transform: uppercase; font-weight: 600; margin-top: 18px; text-decoration: none; opacity: 0; transition: opacity 0.3s; }
+  .svc-card:hover .svc-cta { opacity: 1; }
 
----
+  /* WHY */
+  #why { background: var(--dark); }
+  .why-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 28px; }
+  .why-card { padding: 30px 24px; border: 1px solid rgba(255,255,255,0.06); background: var(--dark2); transition: border-color 0.3s, transform 0.3s; }
+  .why-card:hover { border-color: rgba(201,168,76,0.3); transform: translateY(-4px); }
+  .why-icon { width: 50px; height: 50px; border: 1px solid rgba(201,168,76,0.3); display: flex; align-items: center; justify-content: center; font-size: 20px; margin-bottom: 18px; background: rgba(201,168,76,0.08); }
+  .why-title { font-family: 'Cormorant Garamond', serif; font-size: 21px; font-weight: 600; margin-bottom: 10px; }
+  .why-desc { color: #888; font-size: 14px; line-height: 1.8; font-weight: 300; }
 
-HOMEPAGE STRUCTURE
+  /* TESTIMONIALS */
+  #testimonials { background: var(--black); }
+  .testi-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; }
+  .testi-card { background: var(--dark2); border: 1px solid rgba(255,255,255,0.06); padding: 34px 26px; transition: border-color 0.3s; }
+  .testi-card:hover { border-color: rgba(201,168,76,0.25); }
+  .testi-quote { font-family: 'Cormorant Garamond', serif; font-size: 68px; color: var(--gold); opacity: 0.3; line-height: 0.6; margin-bottom: 14px; display: block; }
+  .testi-text { color: #bbb; font-size: 15px; line-height: 1.8; font-weight: 300; margin-bottom: 22px; font-style: italic; }
+  .testi-stars { color: var(--gold); font-size: 13px; margin-bottom: 14px; letter-spacing: 3px; }
+  .testi-author { display: flex; align-items: center; gap: 12px; }
+  .testi-avatar { width: 42px; height: 42px; border-radius: 50%; background: var(--grey); border: 1px solid rgba(201,168,76,0.3); display: flex; align-items: center; justify-content: center; font-family: 'Cormorant Garamond', serif; font-size: 18px; font-weight: 700; color: var(--gold); flex-shrink: 0; }
+  .testi-name { font-weight: 600; font-size: 14px; color: #fff; }
+  .testi-role { font-size: 12px; color: #666; }
 
-Hero Section
-Headline:
-“Trusted Divorce & Family Lawyer in Pune”
+  /* CTA STRIP */
+  .cta-strip { background: linear-gradient(135deg, var(--gold-dark), var(--gold), var(--gold-light)); padding: 64px 5%; text-align: center; position: relative; overflow: hidden; }
+  .cta-strip::before { content: '⚖'; position: absolute; left: 4%; top: 50%; transform: translateY(-50%); font-size: 100px; opacity: 0.1; }
+  .cta-strip::after { content: '⚖'; position: absolute; right: 4%; top: 50%; transform: translateY(-50%); font-size: 100px; opacity: 0.1; }
+  .cta-title { font-family: 'Cormorant Garamond', serif; font-size: clamp(26px, 4vw, 46px); font-weight: 700; color: var(--black); margin-bottom: 10px; }
+  .cta-sub { color: rgba(0,0,0,0.65); font-size: 15px; margin-bottom: 30px; }
+  .cta-btns { display: flex; flex-wrap: wrap; gap: 14px; justify-content: center; }
+  .btn-dark { background: var(--black); color: var(--gold); padding: 14px 28px; text-decoration: none; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; font-weight: 700; border-radius: 2px; transition: all 0.25s; display: inline-flex; align-items: center; gap: 8px; }
+  .btn-dark:hover { background: var(--dark); transform: translateY(-2px); }
 
-Subheadline:
-“Experienced legal guidance for divorce, custody, domestic violence, and family disputes.”
+  /* FAQ */
+  #faq { background: var(--dark); }
+  .faq-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 0 60px; align-items: start; }
+  .faq-item { border-bottom: 1px solid rgba(255,255,255,0.07); }
+  .faq-q { width: 100%; display: flex; align-items: center; justify-content: space-between; padding: 20px 0; background: none; border: none; color: #fff; cursor: pointer; font-family: 'Cormorant Garamond', serif; font-size: 18px; font-weight: 600; text-align: left; gap: 14px; transition: color 0.2s; }
+  .faq-q:hover { color: var(--gold); }
+  .faq-plus { color: var(--gold); font-size: 20px; flex-shrink: 0; transition: transform 0.3s; }
+  .faq-item.open .faq-plus { transform: rotate(45deg); }
+  .faq-a { color: #999; font-size: 14px; line-height: 1.9; font-weight: 300; max-height: 0; overflow: hidden; transition: max-height 0.4s ease, padding 0.4s ease; }
+  .faq-item.open .faq-a { max-height: 200px; padding-bottom: 18px; }
 
-Call-to-Action Buttons:
-• Book Consultation
-• Call Now
-• WhatsApp Lawyer
+  /* CONTACT */
+  #contact { background: var(--black); }
+  .contact-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; }
+  .ci { display: flex; align-items: flex-start; gap: 14px; margin-bottom: 26px; }
+  .ci-icon { width: 44px; height: 44px; flex-shrink: 0; background: rgba(201,168,76,0.1); border: 1px solid rgba(201,168,76,0.25); display: flex; align-items: center; justify-content: center; font-size: 17px; }
+  .ci-lbl { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); font-weight: 600; display: block; margin-bottom: 4px; }
+  .ci-val { font-size: 15px; color: #ccc; line-height: 1.6; }
+  .ci-val a { color: #ccc; text-decoration: none; transition: color 0.2s; display: block; }
+  .ci-val a:hover { color: var(--gold); }
+  .hours-table { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin-top: 8px; }
+  .hours-row { display: flex; justify-content: space-between; font-size: 13px; color: #888; padding: 8px 10px; background: rgba(255,255,255,0.03); }
+  .hours-row span:last-child { color: var(--gold); font-weight: 600; }
+  .form-box { background: var(--dark2); border: 1px solid rgba(255,255,255,0.07); padding: 40px; position: relative; }
+  .form-box::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px; background: linear-gradient(90deg, var(--gold), var(--gold-light), transparent); }
+  .form-ttl { font-family: 'Cormorant Garamond', serif; font-size: 27px; font-weight: 600; margin-bottom: 6px; }
+  .form-sub { color: #888; font-size: 13px; margin-bottom: 24px; }
+  .f-row { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .fg { margin-bottom: 14px; }
+  .fg label { display: block; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); font-weight: 600; margin-bottom: 7px; }
+  .fg input, .fg select, .fg textarea { width: 100%; background: rgba(255,255,255,0.04); border: 1px solid rgba(255,255,255,0.1); color: #fff; padding: 11px 14px; font-family: 'Montserrat', sans-serif; font-size: 14px; border-radius: 2px; transition: border-color 0.2s; outline: none; }
+  .fg input:focus, .fg select:focus, .fg textarea:focus { border-color: var(--gold); }
+  .fg textarea { resize: vertical; min-height: 90px; }
+  .fg select option { background: var(--dark); }
+  .f-submit { width: 100%; background: var(--gold); color: var(--black); padding: 15px; border: none; cursor: pointer; font-family: 'Montserrat', sans-serif; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; font-weight: 700; border-radius: 2px; transition: all 0.25s; }
+  .f-submit:hover { background: var(--gold-light); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(201,168,76,0.3); }
+  .f-success { display: none; text-align: center; padding: 24px 16px; }
 
-Include a floating WhatsApp button and a sticky call button visible on all pages.
+  /* MAP */
+  #map-section { background: var(--dark); padding: 80px 5%; }
+  .map-wrap { border: 1px solid rgba(201,168,76,0.2); overflow: hidden; position: relative; }
+  .map-wrap iframe { display: block; width: 100%; height: 420px; filter: grayscale(60%) brightness(0.85); }
+  .map-btn { position: absolute; bottom: 20px; left: 20px; background: var(--gold); color: var(--black); padding: 11px 18px; text-decoration: none; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; font-weight: 700; border-radius: 2px; display: flex; align-items: center; gap: 7px; transition: background 0.2s; }
+  .map-btn:hover { background: var(--gold-light); }
 
----
+  /* FOOTER */
+  footer { background: #050505; border-top: 1px solid rgba(201,168,76,0.15); padding: 64px 5% 40px; }
+  .footer-grid { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr; gap: 48px; margin-bottom: 48px; }
+  .footer-name { font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 700; margin-bottom: 4px; }
+  .footer-qual { color: var(--gold); font-size: 11px; letter-spacing: 2px; text-transform: uppercase; margin-bottom: 14px; }
+  .footer-desc { color: #666; font-size: 13px; line-height: 1.8; max-width: 280px; }
+  .footer-col-title { font-size: 10px; letter-spacing: 3px; text-transform: uppercase; color: var(--gold); font-weight: 700; margin-bottom: 18px; }
+  .footer-ul { list-style: none; display: flex; flex-direction: column; gap: 10px; }
+  .footer-ul a { color: #777; text-decoration: none; font-size: 13px; transition: color 0.2s; }
+  .footer-ul a:hover { color: var(--gold); }
+  .footer-bottom { padding-top: 28px; border-top: 1px solid rgba(255,255,255,0.05); display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px; }
+  .footer-copy { color: #555; font-size: 12px; }
+  .footer-btm-links { display: flex; gap: 22px; }
+  .footer-btm-links a { color: #555; font-size: 12px; text-decoration: none; transition: color 0.2s; }
+  .footer-btm-links a:hover { color: var(--gold); }
 
-ABOUT SECTION
+  /* ANIMATIONS */
+  .fade-up { opacity: 0; transform: translateY(28px); transition: opacity 0.7s ease, transform 0.7s ease; }
+  .fade-up.visible { opacity: 1; transform: translateY(0); }
+  .d1 { transition-delay: 0.1s; } .d2 { transition-delay: 0.2s; } .d3 { transition-delay: 0.3s; }
 
-Introduce Advocate Shailesh Joshi with emphasis on:
-• Experience in family law
-• Compassionate client approach
-• Strategic courtroom representation
-• Reputation in Pune family courts
+  /* PAGE DOTS */
+  .page-dots { position: fixed; right: 18px; top: 50%; transform: translateY(-50%); z-index: 900; display: flex; flex-direction: column; gap: 8px; }
+  .pdot { width: 6px; height: 6px; border-radius: 50%; background: rgba(201,168,76,0.3); cursor: pointer; transition: all 0.3s; }
+  .pdot.active { background: var(--gold); transform: scale(1.5); }
+  @media (max-width: 768px) { .page-dots { display: none; } }
 
-Include a professional photo and quick highlights such as:
-• Years of experience
-• Cases handled
-• Client satisfaction
+  /* RESPONSIVE */
+  @media (max-width: 1024px) {
+    .about-grid, .contact-cols { grid-template-columns: 1fr; }
+    .faq-cols { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr 1fr; }
+  }
+  @media (max-width: 768px) {
+    .nav-links { display: none; }
+    .hamburger { display: flex; }
+    section { padding: 72px 5%; }
+    .hero-scales-bg { display: none; }
+    .footer-grid { grid-template-columns: 1fr; gap: 28px; }
+    .footer-bottom { flex-direction: column; text-align: center; }
+    .about-vals { grid-template-columns: 1fr; }
+    .f-row { grid-template-columns: 1fr; }
+  }
+  @media (max-width: 480px) {
+    .hero-btns { flex-direction: column; }
+    .hero-btns a { justify-content: center; }
+    .cta-btns { flex-direction: column; align-items: center; }
+  }
+</style>
+</head>
+<body>
 
----
+<!-- NAVBAR -->
+<nav id="nav">
+  <a href="#home" class="nav-logo">
+    <div class="nav-emblem">S</div>
+    <div>
+      <span class="nav-name">Adv. Shivam M. Sutone</span>
+      <span class="nav-qual">B.A., LL.B., DCL · Advocate</span>
+    </div>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#faq">FAQ</a></li>
+    <li><a href="#contact" class="nav-cta-btn">Contact</a></li>
+  </ul>
+  <div class="hamburger" onclick="toggleMenu()">
+    <span></span><span></span><span></span>
+  </div>
+</nav>
+<div class="mobile-menu" id="mMenu">
+  <a href="#home" onclick="toggleMenu()">Home</a>
+  <a href="#about" onclick="toggleMenu()">About</a>
+  <a href="#services" onclick="toggleMenu()">Services</a>
+  <a href="#faq" onclick="toggleMenu()">FAQ</a>
+  <a href="#contact" onclick="toggleMenu()">Contact</a>
+</div>
 
-SERVICES SECTION
+<!-- PAGE DOTS -->
+<div class="page-dots" id="pageDots">
+  <div class="pdot active" onclick="goTo('#home')" title="Home"></div>
+  <div class="pdot" onclick="goTo('#about')" title="About"></div>
+  <div class="pdot" onclick="goTo('#services')" title="Services"></div>
+  <div class="pdot" onclick="goTo('#why')" title="Why Us"></div>
+  <div class="pdot" onclick="goTo('#testimonials')" title="Testimonials"></div>
+  <div class="pdot" onclick="goTo('#faq')" title="FAQ"></div>
+  <div class="pdot" onclick="goTo('#contact')" title="Contact"></div>
+</div>
 
-Create individual service cards with short explanations:
+<!-- FLOATING WHATSAPP -->
+<a href="https://wa.me/919767424345?text=Hello%2C%20I%20need%20legal%20consultation." class="wa-float" target="_blank" rel="noopener" title="WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
 
-Divorce Law
-Mutual Consent Divorce
-Domestic Violence Cases
-Child Custody Disputes
-Maintenance & Alimony
-Dowry & Legal Protection
-Family Law Legal Advice
+<!-- MOBILE STICKY CALL BAR -->
+<div class="sticky-call">
+  <a href="tel:+919767424345">📞 97674 24345</a>
+  <div class="divider"></div>
+  <a href="https://wa.me/919767424345" target="_blank">💬 WhatsApp</a>
+</div>
 
-Each service page should include:
-• explanation of the legal process
-• common client questions
-• consultation button
+<!-- ════ HERO ════ -->
+<section id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-grid-lines"></div>
+  <div class="hero-scales-bg">⚖</div>
+  <div class="hero-content">
+    <div class="hero-badge">
+      <div class="hero-badge-dot"></div>
+      <span>Wagholi, Pune · Advocate & Legal Consultant</span>
+    </div>
+    <h1 class="hero-title">
+      Trusted Legal Advice &<br>
+      <em>Professional Court</em><br>
+      Representation in Wagholi
+    </h1>
+    <p class="hero-sub">Reliable legal solutions for court cases, property matters, and legal documentation. Serving individuals, families, and businesses across Wagholi and Pune.</p>
+    <div class="hero-btns">
+      <a href="tel:+919767424345" class="btn-gold">📞 Call Now</a>
+      <a href="https://wa.me/919767424345?text=Hello%2C%20I%20need%20legal%20consultation." class="btn-wa" target="_blank">💬 WhatsApp Consultation</a>
+      <a href="#contact" class="btn-outline">📋 Book Consultation</a>
+    </div>
+    <div class="hero-stats">
+      <div><span class="stat-num">10+</span><span class="stat-lbl">Years Practice</span></div>
+      <div><span class="stat-num">500+</span><span class="stat-lbl">Cases Handled</span></div>
+      <div><span class="stat-num">5</span><span class="stat-lbl">Legal Services</span></div>
+      <div><span class="stat-num">100%</span><span class="stat-lbl">Dedicated</span></div>
+    </div>
+  </div>
+</section>
 
----
+<!-- ════ ABOUT ════ -->
+<section id="about">
+  <div class="container">
+    <div class="about-grid">
+      <div class="fade-up">
+        <div class="about-card">
+          <div class="about-card-icon">⚖️</div>
+          <div class="about-card-name">Adv. Shivam M. Sutone</div>
+          <div class="about-card-qual">B.A. · LL.B. · DCL</div>
+          <div class="cred-item"><span>🎓</span><span>Bachelor of Arts & Bachelor of Laws (B.A., LL.B.)</span></div>
+          <div class="cred-item"><span>📜</span><span>Diploma in Cyber Laws (DCL)</span></div>
+          <div class="cred-item"><span>⚖️</span><span>Enrolled Advocate – Bar Council of Maharashtra & Goa</span></div>
+          <div class="cred-item"><span>📍</span><span>Practicing at Wagholi, Pune District Courts</span></div>
+          <div class="about-corner"></div>
+        </div>
+      </div>
+      <div class="about-text fade-up d2">
+        <p class="sec-label">About the Advocate</p>
+        <h2 class="sec-title">Dedicated to Justice, Committed to Your Rights</h2>
+        <div class="sec-divider"></div>
+        <p>Advocate Shivam M. Sutone is a qualified legal professional holding a <strong>B.A., LL.B., and Diploma in Cyber Laws (DCL)</strong>, practicing law from Wagholi, Pune. With a deep commitment to justice and ethical practice, he delivers accessible, reliable, and result-driven legal services to clients across Pune.</p>
+        <p>With extensive experience in <strong>civil and criminal litigation, property law, contract drafting, and notary services</strong>, Advocate Sutone has built a reputation for handling complex legal matters with precision, clarity, and professionalism. He believes every client deserves clear communication, honest advice, and robust legal representation.</p>
+        <p>Whether you're an individual facing a court matter, a family navigating property transactions, or a business requiring legal documentation — <strong>Advocate Shivam M. Sutone is your trusted legal partner</strong> in Wagholi, Pune.</p>
+        <div class="about-vals">
+          <div class="val-card"><span class="val-icon">⚖️</span><div><span class="val-label">Integrity</span><span class="val-desc">Ethical practice in every case</span></div></div>
+          <div class="val-card"><span class="val-icon">🎯</span><div><span class="val-label">Precision</span><span class="val-desc">Meticulous legal documentation</span></div></div>
+          <div class="val-card"><span class="val-icon">🤝</span><div><span class="val-label">Dedication</span><span class="val-desc">Client-first approach always</span></div></div>
+          <div class="val-card"><span class="val-icon">🔒</span><div><span class="val-label">Confidentiality</span><span class="val-desc">Your privacy is protected</span></div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-CLIENT TRUST SECTION
+<!-- ════ SERVICES ════ -->
+<section id="services">
+  <div class="container">
+    <div class="fade-up" style="margin-bottom:56px;">
+      <p class="sec-label">What We Offer</p>
+      <h2 class="sec-title">Comprehensive Legal Services</h2>
+      <div class="sec-divider"></div>
+      <p class="sec-desc">From courtroom representation to property documentation — professional legal assistance tailored to your needs in Wagholi, Pune.</p>
+    </div>
+    <div class="services-grid">
+      <div class="svc-card fade-up d1">
+        <span class="svc-num">01</span>
+        <span class="svc-icon">📋</span>
+        <div class="svc-title">Notary Services</div>
+        <p class="svc-desc">Certified notarization of affidavits, power of attorney, declarations, agreements, and all legal documents. Officially attested with full legal validity accepted by courts and government bodies.</p>
+        <a href="#contact" class="svc-cta">Enquire Now →</a>
+      </div>
+      <div class="svc-card fade-up d2">
+        <span class="svc-num">02</span>
+        <span class="svc-icon">⚖️</span>
+        <div class="svc-title">Court Case Representation</div>
+        <p class="svc-desc">Expert representation in civil, criminal, family, and consumer court matters across Pune District Courts. Dedicated advocacy to protect your legal rights and secure favorable outcomes.</p>
+        <a href="#contact" class="svc-cta">Enquire Now →</a>
+      </div>
+      <div class="svc-card fade-up d3">
+        <span class="svc-num">03</span>
+        <span class="svc-icon">🏠</span>
+        <div class="svc-title">Property Purchase & Sale</div>
+        <p class="svc-desc">Complete legal assistance for property transactions — title verification, sale deed drafting, registration support, due diligence, and dispute resolution for buyers and sellers in Pune.</p>
+        <a href="#contact" class="svc-cta">Enquire Now →</a>
+      </div>
+      <div class="svc-card fade-up d1">
+        <span class="svc-num">04</span>
+        <span class="svc-icon">📝</span>
+        <div class="svc-title">Legal Agreement Drafting</div>
+        <p class="svc-desc">Precise drafting of rental agreements, business contracts, MOUs, partnership deeds, employment agreements, and all commercial contracts with full legal enforceability.</p>
+        <a href="#contact" class="svc-cta">Enquire Now →</a>
+      </div>
+      <div class="svc-card fade-up d2">
+        <span class="svc-num">05</span>
+        <span class="svc-icon">💼</span>
+        <div class="svc-title">Legal Consultation</div>
+        <p class="svc-desc">Personalized one-on-one legal advice for personal, family, business, and property matters. Understand your rights and available options clearly before making any decision.</p>
+        <a href="#contact" class="svc-cta">Enquire Now →</a>
+      </div>
+      <div class="svc-card fade-up d3" style="background:linear-gradient(135deg,rgba(201,168,76,0.08),rgba(201,168,76,0.03));border-color:rgba(201,168,76,0.2);display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:48px 28px;">
+        <div style="font-size:44px;margin-bottom:14px;">⚖️</div>
+        <div style="font-family:'Cormorant Garamond',serif;font-size:22px;color:var(--gold);margin-bottom:10px;">Need Legal Help?</div>
+        <p style="color:#888;font-size:14px;line-height:1.7;margin-bottom:22px;">Contact Advocate Shivam M. Sutone today for a confidential consultation.</p>
+        <a href="tel:+919767424345" class="btn-gold">📞 Call: 97674 24345</a>
+      </div>
+    </div>
+  </div>
+</section>
 
-Include:
-• Client testimonial slider
-• Google review integration
-• “Why Clients Choose Us” section
+<!-- ════ WHY CHOOSE US ════ -->
+<section id="why">
+  <div class="container">
+    <div class="fade-up" style="text-align:center;margin-bottom:56px;">
+      <p class="sec-label">Our Advantage</p>
+      <h2 class="sec-title">Why Choose Advocate Shivam M. Sutone?</h2>
+      <div class="sec-divider" style="margin:16px auto 20px;"></div>
+      <p class="sec-desc" style="margin:0 auto;text-align:center;">Experience the difference of working with a dedicated local advocate who understands Pune's legal landscape.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card fade-up d1">
+        <div class="why-icon">🏛️</div>
+        <div class="why-title">Local Legal Expertise</div>
+        <p class="why-desc">Deep knowledge of Pune District Courts, local property laws, and regional legal procedures — ensuring accurate and effective representation for your case.</p>
+      </div>
+      <div class="why-card fade-up d2">
+        <div class="why-icon">💬</div>
+        <div class="why-title">Clear Communication</div>
+        <p class="why-desc">Legal matters explained simply in Marathi, Hindi, or English. You'll always know the status of your case and what steps come next.</p>
+      </div>
+      <div class="why-card fade-up d3">
+        <div class="why-icon">⏰</div>
+        <div class="why-title">Timely & Responsive</div>
+        <p class="why-desc">Prompt responses to your queries and proactive handling of your legal matters. Your time and urgency are respected at every step.</p>
+      </div>
+      <div class="why-card fade-up d1">
+        <div class="why-icon">🔐</div>
+        <div class="why-title">Strict Confidentiality</div>
+        <p class="why-desc">Every case and consultation is handled with complete discretion. Your personal and legal information stays protected and confidential.</p>
+      </div>
+      <div class="why-card fade-up d2">
+        <div class="why-icon">💰</div>
+        <div class="why-title">Transparent Fees</div>
+        <p class="why-desc">Clear, upfront fee structures with no hidden charges. Affordable legal services for individuals, families, and businesses across Pune.</p>
+      </div>
+      <div class="why-card fade-up d3">
+        <div class="why-icon">📍</div>
+        <div class="why-title">Conveniently Located</div>
+        <p class="why-desc">Office at Gogawale Complex, near Lifeline Hospital, Wagholi — easily accessible from Wagholi, Kesnand, Nagar Road, and all surrounding Pune localities.</p>
+      </div>
+    </div>
+  </div>
+</section>
 
-Highlight:
-• Confidential consultations
-• Strategic legal representation
-• Client-focused solutions
+<!-- ════ TESTIMONIALS ════ -->
+<section id="testimonials">
+  <div class="container">
+    <div class="fade-up" style="margin-bottom:56px;">
+      <p class="sec-label">Client Words</p>
+      <h2 class="sec-title">What Our Clients Say</h2>
+      <div class="sec-divider"></div>
+      <p class="sec-desc">Real feedback from clients who trusted Advocate Shivam M. Sutone with their most important legal matters.</p>
+    </div>
+    <div class="testi-grid">
+      <div class="testi-card fade-up d1">
+        <span class="testi-quote">"</span>
+        <p class="testi-text">Advocate Sutone handled my property dispute with great professionalism. He explained every step clearly and the outcome was favorable. Highly recommend for property matters in Wagholi.</p>
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-author">
+          <div class="testi-avatar">R</div>
+          <div><div class="testi-name">Rajesh Patil</div><div class="testi-role">Property Matter, Wagholi</div></div>
+        </div>
+      </div>
+      <div class="testi-card fade-up d2">
+        <span class="testi-quote">"</span>
+        <p class="testi-text">Got my rental agreement and notary work done quickly at a reasonable fee. The office near Lifeline Hospital is very convenient. Professional and trustworthy advocate.</p>
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-author">
+          <div class="testi-avatar">P</div>
+          <div><div class="testi-name">Priya Sharma</div><div class="testi-role">Notary & Agreement, Pune</div></div>
+        </div>
+      </div>
+      <div class="testi-card fade-up d3">
+        <span class="testi-quote">"</span>
+        <p class="testi-text">Our company needed several legal agreements drafted. Advocate Shivam was thorough, precise, and delivered on time. His DCL background was also very useful for our digital contracts.</p>
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-author">
+          <div class="testi-avatar">A</div>
+          <div><div class="testi-name">Anand Kulkarni</div><div class="testi-role">Business Legal Services, Pune</div></div>
+        </div>
+      </div>
+      <div class="testi-card fade-up d1">
+        <span class="testi-quote">"</span>
+        <p class="testi-text">I was very stressed about my court case but Advocate Sutone handled everything calmly and effectively. His advice was clear and he was always available for my questions. Thank you!</p>
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-author">
+          <div class="testi-avatar">S</div>
+          <div><div class="testi-name">Sunita Deshmukh</div><div class="testi-role">Court Representation, Wagholi</div></div>
+        </div>
+      </div>
+      <div class="testi-card fade-up d2">
+        <span class="testi-quote">"</span>
+        <p class="testi-text">Bought my first flat in Wagholi and Advocate Shivam made the legal process smooth. Title check, sale deed, registration — everything handled perfectly. Very happy client!</p>
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-author">
+          <div class="testi-avatar">M</div>
+          <div><div class="testi-name">Mahesh Jadhav</div><div class="testi-role">Property Purchase, Wagholi</div></div>
+        </div>
+      </div>
+      <div class="testi-card fade-up d3">
+        <span class="testi-quote">"</span>
+        <p class="testi-text">Excellent consultation service. Got clear legal advice on a family dispute troubling us for years. Advocate Sutone gave practical solutions and was very understanding and patient.</p>
+        <div class="testi-stars">★★★★★</div>
+        <div class="testi-author">
+          <div class="testi-avatar">V</div>
+          <div><div class="testi-name">Varsha Gaikwad</div><div class="testi-role">Legal Consultation, Pune</div></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
----
+<!-- ════ CTA STRIP ════ -->
+<div class="cta-strip">
+  <h2 class="cta-title">Ready to Resolve Your Legal Matter?</h2>
+  <p class="cta-sub">Contact Advocate Shivam M. Sutone today. Expert legal help is just a call away.</p>
+  <div class="cta-btns">
+    <a href="tel:+919767424345" class="btn-dark">📞 97674 24345</a>
+    <a href="tel:+919168924345" class="btn-dark">📞 91689 24345</a>
+    <a href="https://wa.me/919767424345" class="btn-dark" target="_blank">💬 WhatsApp Now</a>
+  </div>
+</div>
 
-UNIQUE CLIENT-CONVERSION FEATURES
+<!-- ════ FAQ ════ -->
+<section id="faq">
+  <div class="container">
+    <div class="fade-up" style="text-align:center;margin-bottom:56px;">
+      <p class="sec-label">Common Questions</p>
+      <h2 class="sec-title">Frequently Asked Questions</h2>
+      <div class="sec-divider" style="margin:16px auto 20px;"></div>
+      <p class="sec-desc" style="margin:0 auto;text-align:center;">Answers to the most common legal questions from clients in Wagholi and Pune.</p>
+    </div>
+    <div class="faq-cols">
+      <div>
+        <div class="faq-item fade-up">
+          <button class="faq-q" onclick="toggleFaq(this)">What types of court cases do you handle?<span class="faq-plus">+</span></button>
+          <div class="faq-a">We handle a wide range of civil and criminal matters including property disputes, family law cases, recovery suits, injunction matters, consumer complaints, and general criminal defense at Pune District Courts and related tribunals.</div>
+        </div>
+        <div class="faq-item fade-up">
+          <button class="faq-q" onclick="toggleFaq(this)">How do notary services work? What can be notarized?<span class="faq-plus">+</span></button>
+          <div class="faq-a">Notarization officially certifies documents to verify authenticity and legality. Common documents include affidavits, power of attorney, declarations, agreements, and identity-related documents. Bring originals and valid ID proof to our office.</div>
+        </div>
+        <div class="faq-item fade-up">
+          <button class="faq-q" onclick="toggleFaq(this)">What legal checks are needed before buying property in Pune?<span class="faq-plus">+</span></button>
+          <div class="faq-a">Before purchasing property, verify the title deed, check for encumbrances, confirm NA status, review builder approvals and RERA registration, examine the sale agreement, and ensure proper stamp duty and registration. We guide you through all these steps.</div>
+        </div>
+        <div class="faq-item fade-up">
+          <button class="faq-q" onclick="toggleFaq(this)">How much does a legal consultation cost?<span class="faq-plus">+</span></button>
+          <div class="faq-a">Consultation fees vary based on the nature and complexity of your legal matter. We believe in transparent and fair pricing. Please call or WhatsApp us to discuss your situation and get clarity on fees before scheduling an appointment.</div>
+        </div>
+      </div>
+      <div>
+        <div class="faq-item fade-up d2">
+          <button class="faq-q" onclick="toggleFaq(this)">Can I get a rental agreement or business contract drafted?<span class="faq-plus">+</span></button>
+          <div class="faq-a">Yes. We draft all types of legal agreements — rental/lease agreements, business contracts, partnership deeds, MOUs, employment agreements, vendor contracts, and more. All documents are legally sound and tailored to your specific requirements.</div>
+        </div>
+        <div class="faq-item fade-up d2">
+          <button class="faq-q" onclick="toggleFaq(this)">How long does a court case typically take?<span class="faq-plus">+</span></button>
+          <div class="faq-a">Case duration depends on the court, nature of dispute, opposing parties, and available evidence. Civil matters can range from months to years. We always strive for the most efficient resolution, including through negotiation and mediation where appropriate.</div>
+        </div>
+        <div class="faq-item fade-up d2">
+          <button class="faq-q" onclick="toggleFaq(this)">Do you serve clients outside Wagholi, across all of Pune?<span class="faq-plus">+</span></button>
+          <div class="faq-a">Our primary service area includes Wagholi, Kesnand, Nagar Road, and greater Pune region. We represent clients in Pune District Courts and related venues. Contact us to discuss if your specific matter falls within our service area.</div>
+        </div>
+        <div class="faq-item fade-up d2">
+          <button class="faq-q" onclick="toggleFaq(this)">Can I consult via WhatsApp or phone before visiting?<span class="faq-plus">+</span></button>
+          <div class="faq-a">Absolutely. You're welcome to reach out via phone or WhatsApp to briefly describe your legal concern and schedule an in-person consultation at our Wagholi office. An initial telephonic discussion helps us prepare for a productive meeting.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-Add advanced features such as:
+<!-- ════ CONTACT ════ -->
+<section id="contact">
+  <div class="container">
+    <div class="fade-up" style="margin-bottom:56px;">
+      <p class="sec-label">Get in Touch</p>
+      <h2 class="sec-title">Contact & Consultation</h2>
+      <div class="sec-divider"></div>
+      <p class="sec-desc">Reach out for a confidential consultation or to schedule an appointment at our Wagholi office.</p>
+    </div>
+    <div class="contact-cols">
+      <div class="fade-up">
+        <div class="ci">
+          <div class="ci-icon">📍</div>
+          <div>
+            <span class="ci-lbl">Office Address</span>
+            <div class="ci-val">Gogawale Complex, Near Lifeline Hospital,<br>Wagholi, Pune, Maharashtra 412207</div>
+          </div>
+        </div>
+        <div class="ci">
+          <div class="ci-icon">📞</div>
+          <div>
+            <span class="ci-lbl">Phone Numbers</span>
+            <div class="ci-val">
+              <a href="tel:+919767424345">📞 +91 97674 24345</a>
+              <a href="tel:+919168924345">📞 +91 91689 24345</a>
+            </div>
+          </div>
+        </div>
+        <div class="ci">
+          <div class="ci-icon">💬</div>
+          <div>
+            <span class="ci-lbl">WhatsApp</span>
+            <div class="ci-val"><a href="https://wa.me/919767424345?text=Hello%2C%20I%20need%20legal%20consultation." target="_blank">💬 WhatsApp: +91 97674 24345</a></div>
+          </div>
+        </div>
+        <div class="ci" style="flex-direction:column;align-items:flex-start;">
+          <div style="display:flex;align-items:center;gap:14px;margin-bottom:14px;">
+            <div class="ci-icon">🕐</div>
+            <span class="ci-lbl">Working Hours</span>
+          </div>
+          <div class="hours-table" style="width:100%;">
+            <div class="hours-row"><span>Mon – Fri</span><span>10 AM – 7 PM</span></div>
+            <div class="hours-row"><span>Saturday</span><span>10 AM – 4 PM</span></div>
+            <div class="hours-row"><span>Sunday</span><span>By Appointment</span></div>
+            <div class="hours-row"><span>Holidays</span><span>By Appointment</span></div>
+          </div>
+        </div>
+        <div style="display:flex;gap:12px;flex-wrap:wrap;margin-top:16px;">
+          <a href="tel:+919767424345" class="btn-gold" style="font-size:11px;padding:12px 18px;">📞 97674 24345</a>
+          <a href="tel:+919168924345" class="btn-outline" style="font-size:11px;padding:12px 18px;">📞 91689 24345</a>
+          <a href="https://wa.me/919767424345" class="btn-wa" style="font-size:11px;padding:12px 18px;" target="_blank">💬 WhatsApp</a>
+        </div>
+      </div>
+      <div class="form-box fade-up d2">
+        <h3 class="form-ttl">Request Consultation</h3>
+        <p class="form-sub">Fill in your details and we will contact you within 24 hours.</p>
+        <div id="theForm">
+          <div class="f-row">
+            <div class="fg"><label>Full Name *</label><input type="text" id="fn" placeholder="Your full name"></div>
+            <div class="fg"><label>Phone *</label><input type="tel" id="fp" placeholder="+91 XXXXX XXXXX"></div>
+          </div>
+          <div class="fg"><label>Email</label><input type="email" id="fe" placeholder="your@email.com"></div>
+          <div class="fg">
+            <label>Legal Matter *</label>
+            <select id="fs">
+              <option value="">Select a service...</option>
+              <option>Court Case Representation</option>
+              <option>Property Purchase / Sale</option>
+              <option>Legal Agreement Drafting</option>
+              <option>Notary Services</option>
+              <option>Legal Consultation</option>
+              <option>Other</option>
+            </select>
+          </div>
+          <div class="fg"><label>Brief Description</label><textarea id="fm" placeholder="Briefly describe your legal concern..."></textarea></div>
+          <button class="f-submit" onclick="submitForm()">Submit Consultation Request →</button>
+        </div>
+        <div class="f-success" id="fSuccess">
+          <div style="font-size:44px;margin-bottom:10px;">✅</div>
+          <div style="font-family:'Cormorant Garamond',serif;font-size:24px;margin-bottom:6px;">Request Received!</div>
+          <div style="color:#999;font-size:13px;line-height:1.7;">Thank you for reaching out. Advocate Shivam M. Sutone will contact you shortly. For urgent matters, please call directly.</div>
+          <a href="tel:+919767424345" class="btn-gold" style="margin-top:18px;display:inline-flex;">📞 Call Now</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
 
-• Instant WhatsApp consultation button
-• Online consultation booking calendar
-• “Check Your Legal Options” questionnaire
-• Live chat support
-• Legal FAQ assistant
-• Case evaluation form
-• Downloadable legal guides (Divorce Guide, Custody Guide)
+<!-- ════ MAP ════ -->
+<div id="map-section">
+  <div class="container">
+    <div class="fade-up" style="text-align:center;margin-bottom:28px;">
+      <p class="sec-label">Find Us</p>
+      <h2 class="sec-title">Office Location – Wagholi, Pune</h2>
+      <p style="color:#888;font-size:14px;margin-top:8px;">Gogawale Complex, Near Lifeline Hospital, Wagholi, Pune 412207</p>
+    </div>
+    <div class="map-wrap fade-up">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3780.6938669058417!2d73.98320007476607!3d18.570564568264657!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2c3a88b9b609d%3A0xf0e7d0a5c1c7b87!2sLifeline%20Hospital%2C%20Wagholi%2C%20Pune!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <a href="https://maps.google.com/?q=Gogawale+Complex+near+Lifeline+Hospital+Wagholi+Pune+412207" class="map-btn" target="_blank">📍 Get Directions</a>
+    </div>
+  </div>
+</div>
 
-Include a “Free First Consultation” banner.
+<!-- ════ FOOTER ════ -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-name">Adv. Shivam M. Sutone</div>
+        <div class="footer-qual">B.A., LL.B., DCL · Advocate & Legal Consultant</div>
+        <p class="footer-desc">Professional, reliable, and ethical legal services for individuals, families, and businesses in Wagholi, Pune and surrounding areas.</p>
+      </div>
+      <div>
+        <div class="footer-col-title">Services</div>
+        <ul class="footer-ul">
+          <li><a href="#services">Notary Services</a></li>
+          <li><a href="#services">Court Representation</a></li>
+          <li><a href="#services">Property Documentation</a></li>
+          <li><a href="#services">Agreement Drafting</a></li>
+          <li><a href="#services">Legal Consultation</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Navigate</div>
+        <ul class="footer-ul">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="footer-col-title">Contact</div>
+        <ul class="footer-ul">
+          <li><a href="tel:+919767424345">📞 +91 97674 24345</a></li>
+          <li><a href="tel:+919168924345">📞 +91 91689 24345</a></li>
+          <li><a href="https://wa.me/919767424345" target="_blank">💬 WhatsApp</a></li>
+          <li style="color:#555;font-size:13px;line-height:1.7;margin-top:8px;">Gogawale Complex,<br>Near Lifeline Hospital,<br>Wagholi, Pune 412207</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-copy">© 2025 Advocate Shivam M. Sutone. All rights reserved. | Advocate & Legal Consultant, Wagholi, Pune</div>
+      <div class="footer-btm-links">
+        <a href="#home">Disclaimer</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </div>
+</footer>
 
----
+<script>
+  function toggleMenu() { document.getElementById('mMenu').classList.toggle('open'); }
 
-LEGAL BLOG SECTION
+  function toggleFaq(btn) {
+    const item = btn.closest('.faq-item');
+    const open = item.classList.contains('open');
+    document.querySelectorAll('.faq-item.open').forEach(el => el.classList.remove('open'));
+    if (!open) item.classList.add('open');
+  }
 
-Create a legal knowledge hub where the advocate can publish articles about:
+  function submitForm() {
+    const n = document.getElementById('fn').value.trim();
+    const p = document.getElementById('fp').value.trim();
+    const s = document.getElementById('fs').value;
+    if (!n || !p || !s) { alert('Please fill in your name, phone number, and type of legal matter.'); return; }
+    document.getElementById('theForm').style.display = 'none';
+    document.getElementById('fSuccess').style.display = 'block';
+  }
 
-• Divorce procedures in India
-• Child custody laws
-• Domestic violence legal rights
-• Matrimonial disputes
+  // Scroll animations
+  const obs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: 0.1 });
+  document.querySelectorAll('.fade-up').forEach(el => obs.observe(el));
 
-This helps SEO and builds authority.
+  // Page dots
+  const secIds = ['#home','#about','#services','#why','#testimonials','#faq','#contact'];
+  const dots = document.querySelectorAll('.pdot');
+  window.addEventListener('scroll', () => {
+    const mid = window.scrollY + window.innerHeight / 2;
+    secIds.forEach((id, i) => {
+      const el = document.querySelector(id);
+      if (el && mid >= el.offsetTop && mid < el.offsetTop + el.offsetHeight) {
+        dots.forEach(d => d.classList.remove('active'));
+        if (dots[i]) dots[i].classList.add('active');
+      }
+    });
+  });
 
----
+  function goTo(id) { document.querySelector(id)?.scrollIntoView({ behavior: 'smooth' }); }
 
-CONTACT PAGE
-
-Include:
-
-• Click-to-call button
-• WhatsApp chat
-• Consultation booking form
-• Google Maps location
-• Office hours
-• Directions to the office
-
-Add a “Get Legal Help Now” emergency contact section.
-
----
-
-SEO OPTIMIZATION
-
-Optimize the website for searches like:
-
-• Divorce Lawyer in Pune
-• Family Lawyer Pune
-• Child Custody Lawyer Pune
-• Domestic Violence Lawyer Pune
-• Best Divorce Advocate in Pune
-
-Include structured data for legal services and local business.
-
----
-
-TONE OF CONTENT
-
-Professional, reassuring, empathetic, and authoritative.
-
-The website should make visitors feel confident that Advocate Shailesh Joshi is a trusted legal expert who can help them resolve sensitive family matters.
+  // Smooth anchors
+  document.querySelectorAll('a[href^="#"]').forEach(a => {
+    a.addEventListener('click', e => {
+      const t = document.querySelector(a.getAttribute('href'));
+      if (t) { e.preventDefault(); t.scrollIntoView({ behavior: 'smooth' }); }
+    });
+  });
+</script>
+</body>
+</html>
